@@ -56,7 +56,7 @@ ThreatLVL is a tool for game masters. Here is what it does, and what is on the w
 | Feature | Status |
 |---|---|
 | **Author onboarding**<br>How a third-party campaign creator joins the platform and publishes their first campaign. | Planned |
-| **Campaign sales**<br>Authors sell campaign ebooks; the platform takes a revenue share. | Planned |
+| **Campaign sales**<br>Authors sell licenses to play their campaign books; the platform takes a revenue share. | Planned |
 | **Subscription tier**<br>Unlimited library access for players, with authors paid by play-hours — a Spotify-shaped arrangement rather than a per-sale one. | Planned |
 | **Free tier & sample campaign**<br>A sample campaign anyone can play without paying, demonstrating the platform end to end. | Planned |
 | **Author analytics**<br>Showing authors how their campaigns actually play — engagement, where groups drop off, session length. | Planned |
